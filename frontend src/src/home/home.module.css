@@ -1,0 +1,413 @@
+.container {
+    background: radial-gradient(circle at 50% 10%, rgba(0, 97, 255, 0.16), transparent 52%), #06090f;
+    color: #f1f5f9;
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    padding: 88px 20px 40px;
+}
+
+.nav {
+    position: fixed;
+    top: 0;
+    left: 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    padding: 12px 24px;
+    background: rgba(6, 9, 15, 0.78);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(12px);
+    z-index: 10;
+}
+
+.nav h1 {
+    background: linear-gradient(to right, #0061ff, #60efff);
+    -webkit-background-clip: text;
+    color: transparent;
+    font-weight: 700;
+    font-size: 1.55rem;
+    cursor: pointer;
+}
+
+.nav button {
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    background: rgba(255, 255, 255, 0.08);
+    color: #f8fafc;
+    padding: 8px 18px;
+    border-radius: 999px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.nav button:hover {
+    transform: translateY(-1px);
+    background: linear-gradient(to right, #0061ff, #38bdf8);
+    border-color: transparent;
+    color: #020617;
+    box-shadow: 0 4px 16px rgba(0, 97, 255, 0.35);
+}
+
+.nav button:active {
+    transform: scale(0.96);
+}
+
+.heroCard {
+    width: min(860px, 100%);
+    background: rgba(18, 22, 31, 0.75);
+    border: 1px solid rgba(255, 255, 255, 0.09);
+    border-radius: 28px;
+    padding: 36px 32px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    box-shadow: 0 24px 60px rgba(0, 0, 0, 0.55);
+    backdrop-filter: blur(12px);
+}
+
+.bg {
+    width: 170px;
+    max-width: 45%;
+    margin-bottom: 14px;
+    filter: drop-shadow(0 12px 24px rgba(0, 97, 255, 0.24));
+}
+
+.core {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    width: 100%;
+}
+
+.badge {
+    display: inline-block;
+    padding: 5px 14px;
+    border-radius: 999px;
+    font-size: 0.78rem;
+    font-weight: 600;
+    letter-spacing: 0.4px;
+    color: #7dd3fc;
+    background: rgba(0, 97, 255, 0.16);
+    border: 1px solid rgba(96, 239, 255, 0.25);
+    margin-bottom: 14px;
+}
+
+.core h1 {
+    background: linear-gradient(to right, #3b82f6, #60efff);
+    -webkit-background-clip: text;
+    color: transparent;
+    font-weight: 700;
+    font-size: 2.2rem;
+    margin-bottom: 12px;
+}
+
+.core p {
+    max-width: 640px;
+    color: #cbd5e1;
+    line-height: 1.7;
+    font-size: 0.98rem;
+    margin-bottom: 20px;
+}
+
+.features {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 24px;
+}
+
+.features span {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    padding: 7px 14px;
+    border-radius: 999px;
+    font-size: 0.85rem;
+    color: #e2e8f0;
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.09);
+}
+
+.features span i {
+    color: #60efff;
+}
+
+.btncontainer {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 14px;
+}
+
+.btncontainer button {
+    padding: 12px 24px;
+    font-weight: 600;
+    font-size: 0.95rem;
+    border-radius: 999px;
+    cursor: pointer;
+    transition: 0.2s ease;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.primaryBtn {
+    border: none;
+    color: #020617;
+    background: linear-gradient(to right, #2563eb, #60efff);
+    box-shadow: 0 8px 24px rgba(0, 97, 255, 0.35);
+}
+
+.primaryBtn:hover:not(:disabled) {
+    transform: translateY(-2px);
+    box-shadow: 0 12px 28px rgba(96, 239, 255, 0.35);
+}
+
+.secondaryBtn {
+    background: rgba(255, 255, 255, 0.06);
+    color: #f8fafc;
+    border: 1px solid rgba(255, 255, 255, 0.18);
+}
+
+.secondaryBtn:hover:not(:disabled) {
+    transform: translateY(-2px);
+    background: rgba(255, 255, 255, 0.12);
+    border-color: rgba(96, 239, 255, 0.5);
+}
+
+.btncontainer button:active:not(:disabled) {
+    transform: scale(0.96);
+}
+
+.btncontainer button:disabled {
+    cursor: not-allowed;
+    opacity: 0.5;
+}
+
+.profile {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(to right, #0061ff, #60efff);
+    color: #020617;
+    font-weight: 700;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: 0.15s ease;
+    border-radius: 50%;
+    width: 38px;
+    height: 38px;
+}
+
+.profile:hover {
+    transform: scale(1.06);
+    box-shadow: 0 0 18px rgba(0, 97, 255, 0.65);
+}
+
+.profile:active {
+    transform: scale(0.95);
+}
+
+.profilemenu {
+    position: fixed;
+    top: 68px;
+    right: 20px;
+    min-width: 190px;
+    background-color: rgba(18, 22, 31, 0.96);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    box-shadow: 0 18px 40px rgba(0, 0, 0, 0.6);
+    backdrop-filter: blur(12px);
+    border-radius: 18px;
+    overflow: hidden;
+    z-index: 20;
+    animation: slide 0.2s ease-out 1;
+}
+
+@keyframes slide {
+    0% {
+        opacity: 0;
+        transform: translateY(-8px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.profilemenu h2 {
+    text-align: center;
+    color: transparent;
+    padding: 12px 14px;
+    font-size: 1rem;
+    background: linear-gradient(to right, #3b82f6, #60efff);
+    -webkit-background-clip: text;
+    font-weight: 700;
+}
+
+.profilemenu hr {
+    border: none;
+    height: 1px;
+    background: rgba(255, 255, 255, 0.1);
+}
+
+.pmenusec {
+    padding: 6px;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.pmenusec button {
+    cursor: pointer;
+    text-align: left;
+    width: 100%;
+    padding: 9px 12px;
+    border-radius: 10px;
+    color: #e2e8f0;
+    background-color: transparent;
+    border: none;
+    font-size: 0.9rem;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    transition: background-color 0.15s ease;
+}
+
+.pmenusec button:hover:not(:disabled) {
+    background-color: rgba(255, 255, 255, 0.08);
+}
+
+.pmenusec button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.del {
+    color: #f87171;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.delcontainer {
+    height: 100%;
+    width: 100%;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 30;
+    display: none;
+    align-items: center;
+    flex-direction: column;
+    justify-content: center;
+    background: rgba(2, 6, 23, 0.68);
+    backdrop-filter: blur(10px);
+    padding: 16px;
+}
+
+.confirmcontainer {
+    width: min(420px, 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    box-shadow: 0 24px 50px rgba(0, 0, 0, 0.7);
+    background-color: #111622;
+    padding: 24px;
+    text-align: center;
+    border-radius: 22px;
+}
+
+.confirmcontainer h3 {
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: #f8fafc;
+    margin-bottom: 10px;
+}
+
+.confirmcontainer p {
+    color: #94a3b8;
+    font-size: 0.92rem;
+    line-height: 1.6;
+}
+
+.confirmationbtns {
+    margin-top: 22px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    width: 100%;
+}
+
+.confirmdel,
+.notnow {
+    flex: 1;
+    border: none;
+    padding: 10px 16px;
+    border-radius: 12px;
+    transition: 0.15s ease;
+    font-weight: 600;
+}
+
+.confirmdel {
+    background-color: #dc2626;
+    color: #ffffff;
+}
+
+.notnow {
+    background-color: rgba(255, 255, 255, 0.1);
+    color: #f1f5f9;
+}
+
+.confirmdel:hover:not(:disabled),
+.notnow:hover:not(:disabled) {
+    cursor: pointer;
+    transform: translateY(-1px);
+}
+
+.confirmdel:hover:not(:disabled) {
+    background-color: #b91c1c;
+}
+
+.notnow:hover:not(:disabled) {
+    background-color: rgba(255, 255, 255, 0.18);
+}
+
+.confirmdel:disabled,
+.notnow:disabled {
+    cursor: not-allowed;
+    opacity: 0.6;
+}
+
+@media screen and (max-width: 520px) {
+    .nav {
+        padding: 10px 16px;
+    }
+
+    .nav h1 {
+        font-size: 1.28rem;
+    }
+
+    .heroCard {
+        padding: 26px 18px;
+    }
+
+    .core h1 {
+        font-size: 1.7rem;
+    }
+
+    .bg {
+        width: 135px;
+    }
+}
